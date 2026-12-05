@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "elson-classic",
   "name": "Elson Classic",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "status": "preview",
   "description": "Illustrated talking head with faithful captions and hard punch-ins.",
   "image_policy": {
