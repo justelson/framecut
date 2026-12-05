@@ -4,7 +4,9 @@ Your video editing format, remembered.
 
 Bring a phone recording or separate camera and microphone files. Choose a format, refine it with your agent, and keep your videos feeling like they have the same editor.
 
-**Public preview.** The skill and versioned format library are available. Fresh-machine end-to-end editing has not yet been verified. A default demonstration and the original image-change sound are pending.
+**Public preview.** The skill and versioned format library are available. Fresh-machine end-to-end editing has not yet been verified. The original image-change sound is awaiting redistribution clearance.
+
+[Watch Elson Classic in a published video](https://www.youtube.com/watch?v=aICyhr8NDG0). This demonstrates the reference treatment. The public package has not yet reproduced it in a fresh acceptance run.
 
 ## Start
 

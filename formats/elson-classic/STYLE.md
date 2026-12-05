@@ -14,4 +14,4 @@ The reference treatment uses a short recorded click at image changes. The origin
 
 Preserve original color until a tested grade is approved. No approximate app filter is bundled. Reference coordinates assume 2160 by 3840. A horizontal or long-form adaptation needs an appropriate sample.
 
-This public format awaits its selected demonstration and a fresh end-to-end acceptance run. The utility validates settings and persistence, not subjective fidelity.
+The [published demonstration](https://www.youtube.com/watch?v=aICyhr8NDG0) shows the reference treatment. Sampled frames across its 178 seconds show image inserts, captions and framing changes. Continuous playback and listening were not verified during packaging. Its final humorous annotation is a video-specific exception. This public format still awaits a fresh end-to-end acceptance run. The utility validates settings and persistence, not subjective fidelity.

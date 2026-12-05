@@ -5,7 +5,7 @@
   "version": "0.1.0",
   "status": "preview",
   "description": "Illustrated talking head with faithful captions and hard punch-ins.",
-  "demo_url": null,
+  "demo_url": "https://www.youtube.com/watch?v=aICyhr8NDG0",
   "reference_frame": {
     "width": 2160,
     "height": 3840
