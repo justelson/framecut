@@ -18,6 +18,8 @@ Verify output frame times against the source timestamp map as well as audio samp
 
 ## Technical export
 
+Repeat the speech-boundary and quiet-gap audit on the actual finished export, including every join, opening, ending and flagged internal pause. Compare with the repaired baseline and source context. Check that the final mix still exposes quiet words and has no new lead-in gaps, clipped endings or discarded fragments. Saving a pre-render waveform alone does not satisfy this final check.
+
 Decode the complete video and audio and verify the final seconds. Check duration, dimensions, orientation, cadence, frame count and mapped sample ranges. Do not use -shortest to conceal truncated audio.
 
 When stream-copying locked AAC, compare payload hashes, packet counts and timing including the last packets. Re-encoded audio needs fresh verification and cannot be called PCM-identical. Audio identity only proves preservation of the baseline; it does not establish that the baseline was a good edit.
