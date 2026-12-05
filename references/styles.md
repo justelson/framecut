@@ -17,6 +17,7 @@ For another creator, use Agent Reach to find and read the requested public video
 Inspect openings, middles, endings and transitions with surrounding speech. Use actual video motion, source-resolution frames, waveforms and listening where available. Record source URLs or local IDs, timestamps, measured properties and confidence.
 
 Study editorial structure, take choice, hook, repetition, humor, ending, meaningful pauses, phoneme boundaries, rhythm, framing, crops, cutbacks, gestures, caption font/size/position/case/timing/animation, image coverage, B-roll selection, transitions, music, ducking, effects, color and export characteristics.
+Also record explicit prohibitions and source-type requirements. When extracting or publishing a format, trace each original must/must-not rule to the portable instructions and verification gates. Do not weaken "existing sourced imagery only" to an ambiguous word such as "illustrated," or treat an abstract topic as permission for generated diagrams. A format's own text cannot waive a creator's explicit prohibition. A different image-making treatment requires an explicit creator instruction and a separately recorded override; never infer it from general editorial delegation.
 
 Compare examples. If caption systems, crop behavior or cutting styles conflict, show the conflicting examples and ask which variant the creator wants. Never average incompatible styles into an invented hybrid. Separate repeating rules from one-video exceptions and uncertain observations. Do not invent exact fonts or grading recipes.
 
@@ -41,8 +42,8 @@ Publish only when asked. Remove private paths, transcripts, keys and raw videos.
 Run these from the installed skill directory. The agent supplies real local paths and handles the command output.
 
     python scripts/framecut.py inspect formats/elson-classic
-    python scripts/framecut.py snapshot formats/elson-classic /creator-profile/styles/elson-classic-0.1.1
-    python scripts/framecut.py verify /creator-profile/styles/elson-classic-0.1.1
+    python scripts/framecut.py snapshot formats/elson-classic /creator-profile/styles/elson-classic-0.1.2
+    python scripts/framecut.py verify /creator-profile/styles/elson-classic-0.1.2
 
 Use the creator's chosen writable location on their OS. Snapshot refuses an existing destination. Save approval separately, then select that snapshot in the profile. When customization is requested, edit a new working copy, bump its version, render and approve the changed sample, and snapshot to a new destination. Do not edit an existing snapshot in place.
 

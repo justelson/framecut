@@ -4,7 +4,7 @@
     {
       "id": "elson-classic",
       "name": "Elson Classic",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "path": "elson-classic",
       "summary": "Illustrated talking head with faithful captions and hard punch-ins.",
       "demo_url": "https://www.youtube.com/watch?v=aICyhr8NDG0",

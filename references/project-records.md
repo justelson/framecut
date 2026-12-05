@@ -5,6 +5,7 @@ Create a separate project directory with work and delivery folders. Save source 
 Save framecut-edit.json with schema_version, project_id, pinned style fingerprint, approval or delegated editorial scope, sources, selected take intervals, source sample ranges, output sample positions, sample rates, source picture timestamps and discontinuities, rational frame rate, protected intervals, one-video overrides, visual/caption cues, authorized audio, output versions and verification references. State time units explicitly.
 
 Every direction or correction needs a concrete target and an observable result. For example, keep a continuous ending from its first word through the return gesture, then record which exported interval proves it. Do not use a checkbox marked complete as evidence.
+Maintain a current instruction ledger during the edit. Record added constraints, their scope, protected source/output intervals and final verification. Preserve already accepted speech during a visual-only correction. A creator's signature time-check can be protected for the current edit or saved as their personal preference when requested; it does not become a requirement for everyone installing Framecut.
 
 When captions or another optional treatment are disabled, record that explicit state and omit its production artifacts. Do not generate a sidecar or burn in captions merely to fill the record.
 

@@ -30,6 +30,8 @@ For reported dark frames or playback glitches, inspect the reported intervals wi
 
 ## Visual and format fidelity
 
+Before any preview or final visual render, run the [image-source audit](image-sourcing.md) against every asset actually referenced by the render plan. Inspect each decoded image and its provenance. For Classic, reject generated diagrams, SVGs, mockups, text cards and programmatically drawn PNG/JPEG substitutes. Attractive placement and legible captions cannot compensate for the wrong asset type. Replacing only the opening image does not repair prohibited assets elsewhere. Stop a render when a newly reported violation affects it; preserve the locked dialogue while replacing all affected visuals.
+
 Inspect every distinct visual beat and crop return, plus opening/middle/ending. Check face and hands, source aspect, caption bounds, clipping, obscured reveals, unexpected black frames and sound from inserts. Inspect transitions as sequences, not only stills.
 
 Check the chosen style's treatment across the whole timeline. For Classic, inspect image coverage and purposeful punch-ins through the opening, middle and ending. Token examples of an effect do not establish the requested rhythm. A list of shot counts cannot substitute for seeing the result.
@@ -37,6 +39,7 @@ Check the chosen style's treatment across the whole timeline. For Classic, inspe
 Compare explanatory cues against spoken triggers and gestures using [overlays](overlays.md). Confirm correct symbol, stable position when intended, readable hold, stacking order and behavior after recuts.
 
 Verify faithful captions, deliberate wordplay and creator-corrected wording in the final render and sidecars. Keep source quotes and factual notes separate. New ASR results must not overwrite accepted caption corrections.
+Check every newly protected creator moment in the actual export, with its spoken words and source/output interval. For example, retaining a clock image does not prove that a requested spoken time-check remains. Measure the final encoded runtime separately; satisfy both constraints.
 
 ## Delivery and honest status
 

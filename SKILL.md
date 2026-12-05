@@ -27,6 +27,7 @@ Read [setup](references/setup.md). Handle technical work yourself. Ask for foota
 ## Edit
 
 Read [editing](references/editing.md) and [verification](references/verification.md).
+Read [image sourcing](references/image-sourcing.md) before acquiring visual assets. Elson Classic requires existing sourced imagery. Never substitute generated images, SVGs, programmatically drawn illustrations, diagrams, mockups or text cards. A PNG/JPEG exported from drawing code is still generated. A shortage of relevant assets requires more sourcing, not a different visual treatment. Audit the actual render asset list before previews and final rendering.
 Inspect the whole recording and transcript before choosing cuts or runtime. Map complete/abandoned takes and recorded edit directions before selecting speech. Preserve explicitly requested performances and the setup that makes the next thought intelligible.
 Waveform inspection and removal of unwanted silence at every speech boundary are mandatory unless the creator explicitly specifies otherwise. Preserve intentional expressive pauses and complete phonemes. Transcript markers alone cannot set final cuts.
 
@@ -35,6 +36,7 @@ For a new editorial rearrangement, show the full proposed spoken script and get 
 A continuity repair still removes unwanted silence and failed takes. Never solve over-cutting by returning the full raw recording, or solve a pacing complaint by only adding visuals. Test the repaired passage with context before another full render.
 
 For equations, screenshot stacks, gesture labels or physical transitions, read [overlays](references/overlays.md).
+Apply new creator instructions immediately to the active project and verify them in the export. A requested signature moment, such as a spoken time-check, becomes a protected source/output interval; a runtime limit does not silently override it. Keep creator-specific preferences out of the shared public default.
 
 Load the saved creator profile for future edits. A one-video exception stays in that project. A permanent style change creates a new approved version. Keep the chosen format consistent across agent sessions.
 
