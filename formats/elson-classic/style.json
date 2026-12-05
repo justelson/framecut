@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "elson-classic",
   "name": "Elson Classic",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "status": "preview",
   "description": "Illustrated talking head with faithful captions and hard punch-ins.",
   "demo_url": "https://www.youtube.com/watch?v=aICyhr8NDG0",
@@ -33,7 +33,9 @@
     "remove_unwanted_silence": true,
     "boundary_method": "waveform-and-phoneme",
     "preserve_meaningful_pauses": true,
-    "speed_change": false
+    "speed_change": false,
+    "audit_internal_stalls": true,
+    "record_phoneme_boundaries_and_join_gaps": true
   },
   "punch_ins": {
     "enabled": true,
@@ -43,7 +45,8 @@
       1.22
     ],
     "transition": "hard-cut",
-    "timing": "delivery-led"
+    "timing": "delivery-led",
+    "coverage_review": "opening-middle-ending; resume after protected intervals"
   },
   "image_change_sound": {
     "status": "awaiting-redistribution-clearance",

@@ -26,7 +26,7 @@ Write editorial decisions and exceptions into STYLE.md and repeatable settings i
 
 For a new format, discuss audience, feeling and references in ordinary language. Offer a concrete treatment and render a sample. Avoid a technical questionnaire. Follow the same approval and persistence process.
 
-Customize any format conversationally. One-video changes belong in the project's overrides. Permanent changes create a new approved version. If scope is unclear, ask whether the change applies to this video or future videos. Preserve prior versions and unchanged dimensions.
+Customize any format conversationally. One-video changes belong in the project's overrides. Permanent changes create a new approved version. If scope is unclear, ask whether the change applies to this video or future videos. Preserve prior versions and unchanged dimensions. A one-take performance, no-captions edit, full-screen artwork treatment or slow push-in is a project exception unless explicitly made permanent. At the next recording, resolve the saved default plus the new brief before cutting. Switching back to the usual format includes its editorial pacing and silence cleanup, not merely its overlays.
 
 ## Persist and share
 
@@ -41,8 +41,8 @@ Publish only when asked. Remove private paths, transcripts, keys and raw videos.
 Run these from the installed skill directory. The agent supplies real local paths and handles the command output.
 
     python scripts/framecut.py inspect formats/elson-classic
-    python scripts/framecut.py snapshot formats/elson-classic /creator-profile/styles/elson-classic-0.1.0
-    python scripts/framecut.py verify /creator-profile/styles/elson-classic-0.1.0
+    python scripts/framecut.py snapshot formats/elson-classic /creator-profile/styles/elson-classic-0.1.1
+    python scripts/framecut.py verify /creator-profile/styles/elson-classic-0.1.1
 
 Use the creator's chosen writable location on their OS. Snapshot refuses an existing destination. Save approval separately, then select that snapshot in the profile. When customization is requested, edit a new working copy, bump its version, render and approve the changed sample, and snapshot to a new destination. Do not edit an existing snapshot in place.
 

@@ -27,10 +27,14 @@ Read [setup](references/setup.md). Handle technical work yourself. Ask for foota
 ## Edit
 
 Read [editing](references/editing.md) and [verification](references/verification.md).
-Inspect the whole recording and transcript before choosing cuts or runtime.
+Inspect the whole recording and transcript before choosing cuts or runtime. Map complete/abandoned takes and recorded edit directions before selecting speech. Preserve explicitly requested performances and the setup that makes the next thought intelligible.
 Waveform inspection and removal of unwanted silence at every speech boundary are mandatory unless the creator explicitly specifies otherwise. Preserve intentional expressive pauses and complete phonemes. Transcript markers alone cannot set final cuts.
 
-For a new editorial rearrangement, show the full proposed spoken script and get a flow decision unless the creator delegates editorial decisions for this job. For long videos, save the complete readable script and summarize chapter order in chat. Never silently invent spoken lines. Exact trims and approved revisions follow the named request.
+For a new editorial rearrangement, show the full proposed spoken script and get a flow decision unless the creator delegates editorial decisions for this job. Requests such as 'choose the cut,' 'edit it end to end,' or 'the usual, carry it through' delegate take selection and rearrangement within the stated purpose and established style. Record that scope and proceed without a redundant flow approval. Delegation does not authorize changing the central claim, dropping its essential explanation or exceeding the agreed services and budget. For long videos, save the complete readable script and summarize chapter order in chat. Never silently invent spoken lines. Exact trims and approved revisions follow the named request.
+
+A continuity repair still removes unwanted silence and failed takes. Never solve over-cutting by returning the full raw recording, or solve a pacing complaint by only adding visuals. Test the repaired passage with context before another full render.
+
+For equations, screenshot stacks, gesture labels or physical transitions, read [overlays](references/overlays.md).
 
 Load the saved creator profile for future edits. A one-video exception stays in that project. A permanent style change creates a new approved version. Keep the chosen format consistent across agent sessions.
 
