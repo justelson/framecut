@@ -1,0 +1,17 @@
+# Elson Classic
+
+Preserve the speaker's reasoning and personality. Tighten idle time and retakes while keeping setup, emotional continuity, humor, intentional stumbles and the ending.
+
+For portrait talking-head footage, show complete sourced images above the speaker, with short spoken captions below the image region. Adapt coordinates to actual face and hand movement. Keep relevant imagery nearly continuous, including the opening and ending. Each image explains the current idea. Record uncovered intervals and their necessity. Punch-ins do not replace imagery.
+
+Change stills with hard cuts on meaningful shifts. No automatic dissolves, pans, animated zooms or music. Contain images without stretching, cropping or blurred fills.
+
+Use Arial Bold, white with black outline, mostly lowercase with proper names preserved. One or two readable lines, measured phrase widths, no orphan words or arbitrary word-count chunks. If unavailable, disclose the closest font substitute in a sample. Source quotations remain separate from spoken captions.
+
+Use frequent purposeful picture-only punch-ins and wide cutbacks across the argument. Starting scales are 1.13 and 1.22. Hold each position while its thought reads. Vary timing by delivery. Protect physical reveals and gestures. Avoid a regular timer or an unexplained long tight hold. Keep overlays fixed when cropping the speaker.
+
+The reference treatment uses a short recorded click at image changes. The original click is awaiting redistribution clearance and is not bundled. Do not synthesize a replacement or silently claim a complete sound match. A creator can supply an authorized click. Record event times, source range and gain. Keep it below speech.
+
+Preserve original color until a tested grade is approved. No approximate app filter is bundled. Reference coordinates assume 2160 by 3840. A horizontal or long-form adaptation needs an appropriate sample.
+
+This public format awaits its selected demonstration and a fresh end-to-end acceptance run. The utility validates settings and persistence, not subjective fidelity.

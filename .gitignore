@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+work/
+outputs/
+.framecut/
+node_modules/

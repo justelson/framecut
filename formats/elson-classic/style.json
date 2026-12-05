@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "elson-classic",
+  "name": "Elson Classic",
+  "version": "0.1.0",
+  "status": "preview",
+  "description": "Illustrated talking head with faithful captions and hard punch-ins.",
+  "demo_url": null,
+  "reference_frame": {
+    "width": 2160,
+    "height": 3840
+  },
+  "insert_window": {
+    "x": 180,
+    "y": 110,
+    "width": 1800,
+    "height": 860
+  },
+  "captions": {
+    "enabled": true,
+    "font": "Arial",
+    "weight": "bold",
+    "size": 96,
+    "fill": "#ffffff",
+    "outline_color": "#000000",
+    "outline_width": 8,
+    "center_x": 1080,
+    "center_y": 1100,
+    "max_width": 1840,
+    "max_lines": 2
+  },
+  "speech": {
+    "remove_unwanted_silence": true,
+    "boundary_method": "waveform-and-phoneme",
+    "preserve_meaningful_pauses": true,
+    "speed_change": false
+  },
+  "punch_ins": {
+    "enabled": true,
+    "scales": [
+      1,
+      1.13,
+      1.22
+    ],
+    "transition": "hard-cut",
+    "timing": "delivery-led"
+  },
+  "image_change_sound": {
+    "status": "awaiting-redistribution-clearance",
+    "asset": null
+  },
+  "assets": []
+}

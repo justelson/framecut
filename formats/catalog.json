@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "formats": [
+    {
+      "id": "elson-classic",
+      "name": "Elson Classic",
+      "version": "0.1.0",
+      "path": "elson-classic",
+      "summary": "Illustrated talking head with faithful captions and hard punch-ins.",
+      "demo_url": null,
+      "status": "preview"
+    }
+  ]
+}
