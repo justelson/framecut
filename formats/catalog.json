@@ -4,11 +4,11 @@
     {
       "id": "elson-classic",
       "name": "Elson Classic",
-      "version": "0.2.0",
+      "version": "0.2.2",
       "path": "elson-classic",
       "summary": "Sourced images and faithful captions above a talking head, with delivery-led punch-ins and intact natural performances.",
       "demo_url": "https://github.com/justelson/framecut/releases/download/v0.2.0/elson-classic-demo.mp4",
-      "status": "preview"
+      "status": "stable"
     }
   ]
 }

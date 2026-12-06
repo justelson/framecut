@@ -35,6 +35,21 @@ class Formats(unittest.TestCase):
             with self.assertRaises(ValueError):
                 fc.validate(root)
 
+    def test_release_statuses_and_invalid_status(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder) / "format"
+            fc.shutil.copytree(ROOT / "formats/elson-classic", root)
+            data = fc.read(root / "style.json")
+            for status in ("preview", "stable", "unknown"):
+                with self.subTest(status=status):
+                    data["status"] = status
+                    (root / "style.json").write_text(json.dumps(data))
+                    if status == "unknown":
+                        with self.assertRaises(ValueError):
+                            fc.validate_style(root)
+                    else:
+                        fc.validate_style(root)
+
     def test_verified_needs_evidence(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder) / "format"

@@ -4,7 +4,7 @@ Your video editing format, remembered.
 
 Bring a phone recording or separate camera and microphone files. Choose a format, refine it with your agent, and keep your videos feeling like they have the same editor.
 
-**Public preview.** The skill and versioned format library include a creator-approved finished example. It took revisions to reach that result; broad first-pass reliability and a full VM edit remain unverified.
+**Stable release.** Framecut includes a versioned format library and a creator-approved finished example. See the [example and test evidence](formats/elson-classic/EXAMPLE.md) for the editing target, checks performed and known limits.
 
 [Watch the approved Elson Classic example](https://github.com/justelson/framecut/releases/download/v0.2.0/elson-classic-demo.mp4) · 2:47. See [what to reproduce and what was verified](formats/elson-classic/EXAMPLE.md). The public default is dialogue-only; the original image-change click is not bundled.
 

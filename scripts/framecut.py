@@ -49,7 +49,7 @@ def validate_style(root):
     for field in ("name", "description"):
         if not isinstance(data.get(field), str) or not data[field].strip():
             raise ValueError("Missing " + field)
-    if data.get("status") not in ("preview", "verified"):
+    if data.get("status") not in ("preview", "stable", "verified"):
         raise ValueError("Invalid status")
     demo = data.get("demo_url")
     if demo is not None and (not isinstance(demo, str) or not demo.startswith("https://")):

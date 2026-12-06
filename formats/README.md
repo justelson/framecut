@@ -4,7 +4,7 @@ A free Git-backed library of reusable editing formats.
 
 | Format | Treatment | Status | Demo |
 | --- | --- | --- | --- |
-| [Elson Classic](elson-classic/STYLE.md) | Sourced imagery, faithful captions and delivery-led punch-ins | Public preview; creator-approved example | [Watch the approved example](https://github.com/justelson/framecut/releases/download/v0.2.0/elson-classic-demo.mp4) |
+| [Elson Classic](elson-classic/STYLE.md) | Sourced imagery, faithful captions and delivery-led punch-ins | Stable; creator-approved example | [Watch the approved example](https://github.com/justelson/framecut/releases/download/v0.2.0/elson-classic-demo.mp4) |
 
 Ask Framecut to browse the library, customize a format or bring one from another repository. The agent reads catalog.json and saves a versioned local copy of the selected format. Private formats can stay entirely local.
 

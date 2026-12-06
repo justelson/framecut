@@ -2,8 +2,8 @@
   "schema_version": 1,
   "id": "elson-classic",
   "name": "Elson Classic",
-  "version": "0.2.0",
-  "status": "preview",
+  "version": "0.2.2",
+  "status": "stable",
   "description": "Sourced images and faithful captions above a talking head, with delivery-led punch-ins and intact natural performances.",
   "image_policy": {
     "existing_sourced_imagery_only": true,
