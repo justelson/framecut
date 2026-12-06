@@ -42,8 +42,8 @@ Publish only when asked. Remove private paths, transcripts, keys and raw videos.
 Run these from the installed skill directory. The agent supplies real local paths and handles the command output.
 
     python scripts/framecut.py inspect formats/elson-classic
-    python scripts/framecut.py snapshot formats/elson-classic /creator-profile/styles/elson-classic-0.1.3
-    python scripts/framecut.py verify /creator-profile/styles/elson-classic-0.1.3
+    python scripts/framecut.py snapshot formats/elson-classic /creator-profile/styles/elson-classic-0.2.0
+    python scripts/framecut.py verify /creator-profile/styles/elson-classic-0.2.0
 
 Use the creator's chosen writable location on their OS. Snapshot refuses an existing destination. Save approval separately, then select that snapshot in the profile. When customization is requested, edit a new working copy, bump its version, render and approve the changed sample, and snapshot to a new destination. Do not edit an existing snapshot in place.
 

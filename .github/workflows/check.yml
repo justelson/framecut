@@ -15,3 +15,5 @@ jobs:
           python-version: '3.11'
       - run: python scripts/framecut.py validate .
       - run: python -B -m unittest discover -s tests -v
+      - run: python examples/timeline-review.py work/timeline-self-test
+      - run: python scripts/check_timeline.py work/timeline-self-test/timeline-review.json

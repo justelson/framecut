@@ -7,6 +7,8 @@ Save framecut-edit.json with schema_version, project_id, pinned style fingerprin
 Every direction or correction needs a concrete target and an observable result. For example, keep a continuous ending from its first word through the return gesture, then record which exported interval proves it. Do not use a checkbox marked complete as evidence.
 Maintain a current instruction ledger during the edit. Record added constraints, their scope, protected source/output intervals and final verification. Preserve already accepted speech during a visual-only correction. A creator's signature time-check can be protected for the current edit or saved as their personal preference when requested; it does not become a requirement for everyone installing Framecut.
 
+Save the compact claim/setup/example/turn/payoff map and retained antecedents used to select the script. Save canonical spoken word IDs separately from ASR timestamps, so a timing correction cannot reorder the intended speech. Generate [timeline-review.json](timeline-checks.md) from the actual current renderer inputs, not a second hand-written plan. Store the checker output with its input hashes and invalidate it when the plan or raw assembly changes. Continuous performance and steady-framing intervals are explicit project constraints.
+
 When captions or another optional treatment are disabled, record that explicit state and omit its production artifacts. Do not generate a sidecar or burn in captions merely to fill the record.
 
 Save the creator profile in a reusable local location with a style snapshot, approved sample, permanent preferences and accepted spelling/wordplay. Keep one-video overrides in their project. Do not rely on chat memory for required settings.

@@ -4,9 +4,9 @@ Your video editing format, remembered.
 
 Bring a phone recording or separate camera and microphone files. Choose a format, refine it with your agent, and keep your videos feeling like they have the same editor.
 
-**Public preview.** The skill and versioned format library are available. Fresh-machine end-to-end editing has not yet been verified. The original image-change sound is awaiting redistribution clearance.
+**Public preview.** The skill and versioned format library include a creator-approved finished example. It took revisions to reach that result; broad first-pass reliability and a full VM edit remain unverified.
 
-[Watch Elson Classic in a published video](https://www.youtube.com/watch?v=aICyhr8NDG0). This demonstrates the reference treatment. The public package has not yet reproduced it in a fresh acceptance run.
+[Watch the approved Elson Classic example](https://github.com/justelson/framecut/releases/download/v0.2.0/elson-classic-demo.mp4) · 2:47. See [what to reproduce and what was verified](formats/elson-classic/EXAMPLE.md). The public default is dialogue-only; the original image-change click is not bundled.
 
 ## Start
 
@@ -24,10 +24,10 @@ You need an AI agent that can access local files and run media tools. The agent 
 
 After you approve a style sample, Framecut saves a versioned local snapshot. New topics and upstream updates do not silently change your format. One-video instructions stay with that video. Permanent changes create a new approved version.
 
-The agent inspects actual audio waveforms to trim unwanted silence and protect word endings. It checks storytelling continuity, synchronization, readable captions and the finished export. It works with short and long recordings.
+The agent inspects actual audio waveforms to remove even short unwanted delays at joins while protecting words and intentional delivery. It preserves the setup behind each point, a clear payoff and natural continuous performances. Caption order, raw speech continuity and protected framing have [executable timeline checks](references/timeline-checks.md), alongside source-image checks and review of the actual export. These checks support editorial judgment; they do not certify taste. Framecut works with short and long recordings.
 
 ## Formats
 
-The [library](formats/README.md) is a free Git-backed catalog. Formats contain editorial guidance, settings, reference evidence and optional permitted assets. Demos link to existing video hosts. Contributions use pull requests. There is no backend or paid marketplace.
+The [library](formats/README.md) is a free Git-backed catalog. Formats contain editorial guidance, settings, reference evidence and optional permitted assets. Large demos use release assets or video hosts rather than Git blobs. Contributions use pull requests. There is no backend or paid marketplace.
 
 The first format is Elson Classic. The bundled utility validates the catalog, snapshots a format and checks snapshot integrity. See [contributing](CONTRIBUTING.md).

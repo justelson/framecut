@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "elson-classic-v3",
+  "format_version": "0.2.0",
+  "creator_approved": true,
+  "approval_date": "2026-12-06",
+  "demo_url": "https://github.com/justelson/framecut/releases/download/v0.2.0/elson-classic-demo.mp4",
+  "sha256": "8fdc62f3898b4cd09de10c108d48dbeb19f9228547d3c38bd0fc5ad4c880d531",
+  "bytes": 111534131,
+  "duration_s": 166.971,
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "frames": 4007,
+  "sourced_image_count": 31,
+  "audio": "dialogue only",
+  "reference_kind": "creator-approved finished edit",
+  "evaluation": {
+    "first_pass_accepted": false,
+    "editing_completed_locally": true,
+    "fresh_agent_model": "GPT-6.2 Sol",
+    "initial_public_skill_test": true,
+    "creator_corrections_and_parent_review": true,
+    "full_vm_edit_verified": false,
+    "agent_subjective_listening_available": false,
+    "full_av_decode_passed": true,
+    "final_audio_matches_locked_processed_mix": true,
+    "continuous_outro_source_pcm_verified": true,
+    "general_first_pass_reliability_proven": false,
+    "new_timeline_gate_passed_on_legacy_word_metadata": false,
+    "new_timeline_gate_findings": "See tests/acceptance-0.2.0.md: stale word-end metadata and an ASR-indicated caption-tail timing question. Approved media preserved unchanged."
+  },
+  "observable_examples": [
+    {
+      "output_s": [
+        0,
+        11.167
+      ],
+      "lesson": "Hook advances directly into the personal introduction instead of a redundant second preamble."
+    },
+    {
+      "output_s": [
+        11.167,
+        14.517
+      ],
+      "lesson": "Creator-specific time-check and phone reveal remain legible; this is not a required clock moment for other creators."
+    },
+    {
+      "output_s": [
+        27,
+        62
+      ],
+      "lesson": "Keep the explanation supplying context for the later social-media transition."
+    },
+    {
+      "output_s": [
+        128.7,
+        150.623
+      ],
+      "lesson": "Introduce the internal perspective before questioning it and promising a future video."
+    },
+    {
+      "output_s": [
+        150.623,
+        166.971
+      ],
+      "lesson": "Continuous closing performance with original pauses and steady framing."
+    }
+  ]
+}

@@ -8,6 +8,10 @@ Compare a fresh cut transcript with the approved spoken script, including comple
 
 Check that every explicit recorded instruction has a disposition and every selected take matches the take map. Check meaningful setup before each question or reference. Confirm that a continuity repair still removes idle time and retakes. Verify protected gesture, joke and goodbye sequences in context.
 
+Inspect the first transition after the hook and the complete ending as editorial units. Confirm that an unnecessary preamble has not delayed the hook, that a future-video promise names a comprehensible topic, and that a natural sign-off has not been chopped into small pieces. Check every join's short lead and tail, even below 250 ms; a numeric threshold cannot certify pleasant pacing. Distinguish intentional performance pauses from unintended cut handles.
+
+Run `python scripts/check_timeline.py PROJECT/timeline-review.json` as described in [timeline checks](timeline-checks.md). The report must refer to the current plan and raw assembled WAV hashes. This catches mechanical violations, not taste. Review semantic dependencies and actual sound separately. A repaired ASR transcript must retain the independently chosen word order; include quiet words recovered on a later pass without leaving stale neighboring timestamps.
+
 Create a short encoded preview containing the actual repaired joins, difficult graphics, longest captions, gesture timing, punch-in and return. Inspect it at delivery resolution and a realistic viewing size. Do not spend another full render on a known-bad cut. When the creator delegates the edit, these are agent quality checks rather than new routine approval requests.
 
 ## Synchronization
@@ -23,6 +27,8 @@ Repeat the speech-boundary and quiet-gap audit on the actual finished export, in
 Decode the complete video and audio and verify the final seconds. Check duration, dimensions, orientation, cadence, frame count and mapped sample ranges. Do not use -shortest to conceal truncated audio.
 
 When stream-copying locked AAC, compare payload hashes, packet counts and timing including the last packets. Re-encoded audio needs fresh verification and cannot be called PCM-identical. Audio identity only proves preservation of the baseline; it does not establish that the baseline was a good edit.
+
+Compare matching processing stages. Raw source/assembly identity is checked before high-pass, limiting or mixing; final decoded audio is compared with the locked processed mix, or stream-copied AAC packets with that AAC lock. A raw-to-filtered correlation threshold is not an identity test. For an explicitly continuous performance, prove the retained source sample sequence survives without an interior splice, inserted silence or time change. Check its steady framing when protected. Do not “fix” its original expressive pauses during the generic gap scan.
 
 Before joining independently rendered segments with stream copy, check codec configuration, profile, pixel format, dimensions, sample aspect, time base, frame cadence, field order and color metadata. Matching file extensions and nominal resolution are insufficient. Normalize incompatible segments or encode one consistent stream. Treat changes between hardware-encoded cuts and software-rendered zooms as a specific compatibility risk to test.
 
