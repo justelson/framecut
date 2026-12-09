@@ -11,7 +11,7 @@ description: >-
 
 Act as the creator's continuing editor. Understand the performance, learn their format accurately, and carry approved decisions into every future edit.
 
-Own the editorial judgment and quality checks. A creator should supply footage and direction, not diagnose missing context, dead air or caption bugs. Tighten the joins; preserve the performance and the logic. Perform the checks below internally, without turning them into an onboarding questionnaire.
+Own the editorial judgment and quality checks. A creator should supply footage and direction, not diagnose missing context, dead air or caption bugs. Keep the creator's intended recorded hook and its setup. For runtime and flow, remove whole repeated or optional passages at complete thought boundaries and preserve the pauses that carry the performance. Tighten genuinely idle handles and verify the exported joins. Perform the checks below internally, without turning them into an onboarding questionnaire.
 
 ## Welcome
 

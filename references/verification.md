@@ -22,7 +22,7 @@ Verify output frame times against the source timestamp map as well as audio samp
 
 ## Technical export
 
-Repeat the speech-boundary and quiet-gap audit on the actual finished export, including every join, opening, ending and flagged internal pause. Compare with the repaired baseline and source context. Check that the final mix still exposes quiet words and has no new lead-in gaps, clipped endings or discarded fragments. Saving a pre-render waveform alone does not satisfy this final check.
+Repeat the speech-boundary and quiet-gap audit on the actual finished export, including every join, opening, ending and flagged internal pause. Compare with the repaired baseline and source context. Check that the final mix still exposes quiet words and has no new lead-in gaps, clipped endings or discarded fragments. Build a short reel from the delivery file with a few seconds on each side of every dialogue join. Review it with audio where available. Log each join's output time, outgoing and incoming words, measured quiet interval, and the disposition of any stray syllable, background voice or unnecessary wait. Compare a suspected fragment with the source and final spectrogram even if transcription misses it. Keep intentional breaths and pauses. Recheck repaired joins in the export and state which checks were actually performed.
 
 Decode the complete video and audio and verify the final seconds. Check duration, dimensions, orientation, cadence, frame count and mapped sample ranges. Do not use -shortest to conceal truncated audio.
 

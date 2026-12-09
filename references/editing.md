@@ -8,7 +8,7 @@ Make a compact take map before cutting. For each repeated passage, record its so
 
 Record spoken editing directions separately from audience-facing speech, with their exact target intervals. Keep explicitly protected stumbles, jokes, reactions and endings. Exclude ordinary editor instructions from the output. If the creator deliberately turns a mistake into a joke and returns to finish it, preserve the whole performance.
 
-Preserve the question's meaning. Alternate takes that change a negation, pronoun, subject or premise are editorially different, even if the transcript is fluent. Compare every hook candidate in context and explain a material departure from the requested take before rendering.
+Preserve the question's meaning. Alternate takes that change a negation, pronoun, subject or premise are editorially different, even if the transcript is fluent. Identify the authored opening from creator direction, repeated opening takes and the transition into the setup. Use a complete recorded take and let its delivery land. Pull a later excerpt forward only when the creator requests a cold open or delegates opening selection and no intended opening is evident.
 
 ## Build complete thoughts
 
@@ -17,6 +17,8 @@ Read and inspect both sides of each proposed splice with surrounding delivery. I
 Protect the opening's route into the subject. A clock, gesture or personal introduction often sets up the line immediately after it. Treat that sequence as a unit when its meaning or delivery depends on continuity. Search redundant middle material for savings before damaging the opening.
 
 The hook should advance into the story. A second sentence that restates or apologizes for an already clear hook can delay it; remove that preamble when no later line depends on it. Preserving context means keeping necessary premises, not every qualification. Before locking speech, write a short internal map of the claim, needed setup, example, turn and payoff, with the selected source spans. For each retained “this,” “that,” “they,” question or promised follow-up, identify the retained antecedent. Read the resulting script without the discarded material. A viewer must understand the point and what a promised future video will cover. The creator does not need to approve this map when they delegated the edit.
+
+When a cut feels choppy or needs to get shorter, remove a whole repeated point, abandoned take or optional passage at complete thought boundaries first. Play the adjacent retained thoughts together and check that the transition carries the same mood or an intentional change. Preserve expressive breaths, hesitations and pauses within the chosen performance. Inspect idle handles separately.
 
 Use the approved purpose to decide order. For example, explain how a message could make someone look eager before asking how that message would look when shared. Moving whole thoughts can reveal the speaker's argument without inventing words. Check the whole reordered argument again.
 
